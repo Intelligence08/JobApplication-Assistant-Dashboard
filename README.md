@@ -164,10 +164,4 @@ _Documentation for connecting your Google Doc resume template will be added in a
 
 If you encounter any issues or have questions, please open an issue on our GitHub repository.
 
----
 
-Happy job hunting with Job Assistant! May your perfect match be just a click away.
-
-Farhad Faraji
-[My LinkedIn](https://linkedin.com/in/farhadfaraji)
-farhadham2@gmail.com
